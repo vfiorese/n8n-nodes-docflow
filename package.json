@@ -38,7 +38,7 @@
     ],
     "strict": true
   },
-  "name": "n8n-nodes-docflow",
+  "name": "@vfiorese/n8n-nodes-docflow",
   "peerDependencies": {
     "n8n-workflow": "*"
   },

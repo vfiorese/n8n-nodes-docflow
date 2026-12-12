@@ -1,4 +1,4 @@
-# n8n-nodes-docflow
+# @vfiorese/n8n-nodes-docflow
 
 Send documents for e-signature from n8n with [DocFlow](https://getdocflow.eu) — private e-signature built for AI agents and automations.
 
@@ -8,12 +8,12 @@ Send documents for e-signature from n8n with [DocFlow](https://getdocflow.eu) �
 
 ## Installation
 
-In n8n: **Settings → Community Nodes → Install** → `n8n-nodes-docflow`.
+In n8n: **Settings → Community Nodes → Install** → `@vfiorese/n8n-nodes-docflow`.
 
 Self-hosted alternative:
 
 ```bash
-npm install n8n-nodes-docflow
+npm install @vfiorese/n8n-nodes-docflow
 ```
 
 ## Credentials
