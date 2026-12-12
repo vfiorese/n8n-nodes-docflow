@@ -1,0 +1,58 @@
+{
+  "author": {
+    "email": "support@getdocflow.eu",
+    "name": "Virgilio Fiorese"
+  },
+  "description": "n8n community node for DocFlow (getdocflow.eu) \u2014 private e-signature for AI agents and automations. Pay only per successfully signed document.",
+  "devDependencies": {
+    "@n8n/node-cli": "^1.5.5",
+    "@types/node": "^22.0.0",
+    "n8n-workflow": "^3.5.3",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist"
+  ],
+  "homepage": "https://getdocflow.eu",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "docflow",
+    "e-signature",
+    "esign",
+    "signing"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "n8n": {
+    "credentials": [
+      "dist/credentials/DocFlowApi.credentials.js"
+    ],
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/nodes/DocFlow/DocFlow.node.js",
+      "dist/nodes/DocFlowTrigger/DocFlowTrigger.node.js"
+    ],
+    "strict": true
+  },
+  "name": "n8n-nodes-docflow",
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vfiorese/n8n-nodes-docflow.git"
+  },
+  "scripts": {
+    "build": "tsc && cp nodes/DocFlow/docflow.svg dist/nodes/DocFlow/docflow.svg && cp nodes/DocFlow/docflow.svg dist/nodes/DocFlowTrigger/docflow.svg && cp credentials/docflow.svg dist/credentials/docflow.svg",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "prepublishOnly": "npm run build",
+    "test": "npm run build && node --test tests/*.test.js"
+  },
+  "version": "0.1.0"
+}
